@@ -1,0 +1,14 @@
+pre-commit:
+  parallel: true
+  commands:
+    biome:
+      root: "next/"
+      glob: "**/*.{ts,tsx,js,jsx,json}"
+      run: |
+        bunx biome check --write {staged_files}
+        git add -- {staged_files}
+
+    typescript:
+      root: "next/"
+      glob: "**/*.{ts,tsx}"
+      run: bunx tsc --incremental false --noEmit

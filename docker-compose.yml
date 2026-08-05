@@ -1,0 +1,14 @@
+services:
+  next:
+    build:
+      context: ./next
+    volumes:
+      - ./next:/next
+    tty: true
+    stdin_open: true
+    command: ash -c 'bun install && bun dev'
+    ports:
+      - "3000:3000"
+    environment:
+      - WATCHPACK_POLLING=true
+      - CHOKIDAR_USEPOLLING=true
