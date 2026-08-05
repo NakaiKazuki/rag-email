@@ -27,7 +27,7 @@
       "quoteStyle": "single",
       "jsxQuoteStyle": "double",
       "semicolons": "asNeeded",
-      "trailingCommas": "all",
+      "trailingCommas": "none",
       "arrowParentheses": "always"
     }
   },
