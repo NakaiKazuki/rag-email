@@ -9,3 +9,6 @@ services:
     command: ash -c 'bun install && bun dev'
     ports:
       - "3000:3000"
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - WATCHPACK_POLLING=true
